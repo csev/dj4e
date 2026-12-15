@@ -449,16 +449,20 @@
                     "type": "video",
                     "title": "DJ 11.01 Python Objects Terminology Explained (10:40)",
                     "youtube_preplus": "u9xZE5t9Y30",
-                    "youtube": "MafXTB8UXIg",
-                    "kaltura_id": "1_vvmki3m0",
+                    "youtube_26": "MafXTB8UXIg",
+                    "kaltura_26": "1_vvmki3m0",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_11_01",
+                    "target": "modal",
                     "media": "lesson-11-OO-Python/01-14-Objects-A-2016-11-03.m4v"
                 },
                 {
                     "type": "video",
                     "title": "DJ 11.02 Python Classes, Objects, and the Self Keyword (8:21)",
                     "youtube_preplud": "xYSY7JwpqTM",
-                    "youtube": "cBgtQK6vhN4",
-                    "kaltura_id": "1_upm89fy3",
+                    "youtube_26": "cBgtQK6vhN4",
+                    "kaltura_26": "1_upm89fy3",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_11_02",
+                    "target": "modal",
                     "media": "lesson-11-OO-Python/02-14-Objects-B-2023-12-28.m4v",
                     "youtube-2016": "b2vc5uzUfoE"
                 },
@@ -466,8 +470,10 @@
                     "type": "video",
                     "title": "DJ 11.03 Python Object Lifecycle: Constructors and Destructors (6:09)",
                     "youtube_preplus": "7A5PEOK-AF0",
-                    "youtube": "QSaHfuMf5QI",
-                    "kaltura_id": "1_oa32nueq",
+                    "youtube_26": "QSaHfuMf5QI",
+                    "kaltura_26": "1_oa32nueq",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_11_03",
+                    "target": "modal",
                     "media": "lesson-11-OO-Python/03-14-Objects-C-2023-12-28.m4v",
                     "youtube-2016": "bal0Fv6QE9w"
                 },
@@ -475,16 +481,20 @@
                     "type": "video",
                     "title": "DJ 11.04 Inheritance in Object-Oriented Programming (7:34)",
                     "youtube_preplus": "VzVaj8orzOE",
-                    "youtube": "cOf7g_E2G8g",
-                    "kaltura_id": "1_gukz6d1c",
+                    "youtube_26": "cOf7g_E2G8g",
+                    "kaltura_26": "1_gukz6d1c",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_11_04",
+                    "target": "modal",
                     "media": "lesson-11-OO-Python/04-14-Objects-D-2023-12-28.m4v",
                     "youtube-2016": "EE9PaHPPm2w"
                 },
                 {
                     "type": "video",
                     "title": "DJ 11.05 Python Variables Are Pointers, Not Drawers in CPython (7:29)",
-                    "youtube": "zoD2GY11dcY",
-                    "kaltura_id": "1_jpi8vnmv",
+                    "youtube_26": "zoD2GY11dcY",
+                    "kaltura_26": "1_jpi8vnmv",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_11_05",
+                    "target": "modal",
                     "media": "lesson-11-OO-Python/05-14-Py-01-Variables-2025-09.m4v"
                 },
                 {
@@ -577,16 +587,20 @@
                 {
                     "type": "video",
                     "title": "DJ 08.01 Django Models: ORM and Migrations (19:59)",
-                    "kaltura_id": "1_55pyvf75",
+                    "kaltura_26": "1_55pyvf75",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_08_01",
+                    "target": "modal",
                     "media": "lesson-08-models/01-DJ-02-Models.m4v",
                     "note": "Audio is messed up in FCPX",
-                    "youtube": "AqsPifp-ccc"
+                    "youtube_26": "AqsPifp-ccc"
                 },
                 {
                     "type": "video",
                     "title": "DJ 08.02 Django Migrations: Creating and Applying Database Schema Changes (7:54)",
-                    "youtube": "YqARGlI6bGc",
-                    "kaltura_id": "1_heb425uc",
+                    "youtube_26": "YqARGlI6bGc",
+                    "kaltura_26": "1_heb425uc",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_08_02",
+                    "target": "modal",
                     "media": "lesson-08-models/02-DJ-02-Models-Migrate-From-03.m4v",
                     "todo": "Need to make migration fit better in DJ-02",
                     "project": "DJ 03 Many 05 Migrate"
@@ -594,18 +608,22 @@
                 {
                     "type": "video",
                     "title": "DJ 08.03 Django Tutorial 2 on Python Anywhere: File Paths and Database Migrations (29:20)",
-                    "kaltura_id": "1_fhq2ghe3",
+                    "kaltura_26": "1_fhq2ghe3",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_08_03",
+                    "target": "modal",
                     "media": "lesson-08-models/03-04_paw_models_2026.m4v",
                     "project": "DJ4E-Demos tutorial02 tutorial02",
-                    "youtube": "VmWRxV6iAPI"
+                    "youtube_26": "VmWRxV6iAPI"
                 },
                 {
                     "type": "video",
                     "title": "DJ 08.04 Resetting Django Database When Migrations Fail (5:47)",
-                    "kaltura_id": "1_mmb1947c",
+                    "kaltura_26": "1_mmb1947c",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_08_04",
+                    "target": "modal",
                     "media": "lesson-08-models/04-tut2-reset-database-edit.mov",
                     "project": "tut2 reset database edit",
-                    "youtube": "GOQIJbTSzoQ"
+                    "youtube_26": "GOQIJbTSzoQ"
                 },
                 {
                     "type": "header",
@@ -719,23 +737,29 @@
                 {
                     "type": "video",
                     "title": "DJ 05.01 HTML Parsing and Standard Evolution (5:53)",
-                    "kaltura_id": "1_a0josh9c",
+                    "kaltura_26": "1_a0josh9c",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_05_01",
+                    "target": "modal",
                     "media": "lesson-05-html/01-Web-02-HTML-A.m4v",
-                    "youtube": "yWmJSO5xQlU"
+                    "youtube_26": "yWmJSO5xQlU"
                 },
                 {
                     "type": "video",
                     "title": "DJ 05.02 Basic HTML Document Structure and Syntax (13:53)",
-                    "kaltura_id": "1_fyok19ax",
+                    "kaltura_26": "1_fyok19ax",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_05_02",
+                    "target": "modal",
                     "media": "lesson-05-html/02-Web-02-HTML-B.m4v",
-                    "youtube": "fh3omoEiebQ"
+                    "youtube_26": "fh3omoEiebQ"
                 },
                 {
                     "type": "video",
                     "title": "DJ 05.03 Document Object Model vs HTML Source Code (13:34)",
-                    "kaltura_id": "1_dwa48de3",
+                    "kaltura_26": "1_dwa48de3",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_05_03",
+                    "target": "modal",
                     "media": "lesson-05-html/03-Web-02-HTML-Code.m4v",
-                    "youtube": "wYc6l28v7Cs"
+                    "youtube_26": "wYc6l28v7Cs"
                 },
                 {
                     "type": "header",
@@ -843,37 +867,47 @@
                 {
                     "type": "video",
                     "title": "DJ 06.01 CSS: Styling HTML in Web Applications (12:47)",
-                    "kaltura_id": "1_omddte6i",
+                    "kaltura_26": "1_omddte6i",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_06_01",
+                    "target": "modal",
                     "media": "lesson-06-css/01-Web-02-CSS-A.m4v",
-                    "youtube": "blWx62Js7T0"
+                    "youtube_26": "blWx62Js7T0"
                 },
                 {
                     "type": "video",
                     "title": "DJ 06.02 Three Methods for Applying CSS in HTML (15:03)",
-                    "kaltura_id": "1_qs5quxzr",
+                    "kaltura_26": "1_qs5quxzr",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_06_02",
+                    "target": "modal",
                     "media": "lesson-06-css/02-Web-02-CSS-B.m4v",
-                    "youtube": "nMU8wMgasJ8"
+                    "youtube_26": "nMU8wMgasJ8"
                 },
                 {
                     "type": "video",
                     "title": "DJ 06.03 CSS: Images, Colors, and Fonts (13:39)",
-                    "kaltura_id": "1_ul315ql1",
+                    "kaltura_26": "1_ul315ql1",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_06_03",
+                    "target": "modal",
                     "media": "lesson-06-css/03-Web-02-CSS-C.m4v",
-                    "youtube": "7KWtFdqXiqE"
+                    "youtube_26": "7KWtFdqXiqE"
                 },
                 {
                     "type": "video",
                     "title": "DJ 06.04 How Cascading Style Sheets Work (13:25)",
-                    "kaltura_id": "1_20pnhnvn",
+                    "kaltura_26": "1_20pnhnvn",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_06_04",
+                    "target": "modal",
                     "media": "lesson-06-css/04-Web-03-CSS-Code-A.m4v",
-                    "youtube": "2Eu96WnoHBY"
+                    "youtube_26": "2Eu96WnoHBY"
                 },
                 {
                     "type": "video",
                     "title": "DJ 06.05 HTML/CSS Examples: Fonts, Colors, and Layout Techniques (25:49)",
-                    "kaltura_id": "1_2p3in9d8",
+                    "kaltura_26": "1_2p3in9d8",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_06_05",
+                    "target": "modal",
                     "media": "lesson-06-css/05-Web-03-CSS-Code-B.m4v",
-                    "youtube": "MHqI-PKBl_A"
+                    "youtube_26": "MHqI-PKBl_A"
                 },
                 {
                     "type": "header",
@@ -989,9 +1023,11 @@
                 {
                     "type": "video",
                     "title": "DJ 09.01 Model-View-Controller Pattern in Web Development (7:07)",
-                    "kaltura_id": "1_io5sca3j",
+                    "kaltura_26": "1_io5sca3j",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_09_01",
+                    "target": "modal",
                     "media": "lesson-09-mvc/01-DJ-05-MVC.m4v",
-                    "youtube": "XvWG5KMncOU",
+                    "youtube_26": "XvWG5KMncOU",
                     "project": "DJ 05 MVC"
                 },
                 {
@@ -1073,57 +1109,71 @@
                 {
                     "type": "video",
                     "title": "DJ 10.01 Django Views and Templates: Application Output (6:59)",
-                    "kaltura_id": "1_ls59lpcv",
+                    "kaltura_26": "1_ls59lpcv",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_10_01",
+                    "target": "modal",
                     "media": "lesson-10-views/01-DJ-06-Views-01-Urls.m4v",
-                    "youtube": "AQFC13D2mRM",
+                    "youtube_26": "AQFC13D2mRM",
                     "project": "DJ 06 Views 01 Urls"
                 },
                 {
                     "type": "video",
                     "title": "DJ 10.02 Django Template Views and Request Objects (6:19)",
-                    "kaltura_id": "1_ee6q7w4k",
+                    "kaltura_26": "1_ee6q7w4k",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_10_02",
+                    "target": "modal",
                     "media": "lesson-10-views/02-DJ-06-Views-02-Views.m4v",
-                    "youtube": "9Qk4vJMssMo",
+                    "youtube_26": "9Qk4vJMssMo",
                     "project": "DJ 06 Views 02 Views"
                 },
                 {
                     "type": "video",
                     "title": "DJ 10.03 XSS prevention with HTML escaping in Django (15:36)",
-                    "kaltura_id": "1_jlx4suin",
+                    "kaltura_26": "1_jlx4suin",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_10_03",
+                    "target": "modal",
                     "media": "lesson-10-views/03-DJ-06-Views-03-Detail.m4v",
-                    "youtube": "SAAWE4Hz6Mk",
+                    "youtube_26": "SAAWE4Hz6Mk",
                     "project": "DJ 06 Views 03 Detail"
                 },
                 {
                     "type": "video",
                     "title": "DJ 10.04 Django Templates: Rendering and Context (10:05)",
-                    "kaltura_id": "1_rr28mcvn",
+                    "kaltura_26": "1_rr28mcvn",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_10_04",
+                    "target": "modal",
                     "media": "lesson-10-views/04-DJ-06-Views-04-Templates.m4v",
-                    "youtube": "mTvWrpMGWBA",
+                    "youtube_26": "mTvWrpMGWBA",
                     "project": "DJ 06 Views 04 Templates"
                 },
                 {
                     "type": "video",
                     "title": "DJ 10.05 Django Template Language: Variable Substitution and Automatic Escaping (10:59)",
-                    "kaltura_id": "1_wcl2tubu",
+                    "kaltura_26": "1_wcl2tubu",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_10_05",
+                    "target": "modal",
                     "media": "lesson-10-views/05-DJ-06-Views-05-DTL.m4v",
-                    "youtube": "teL44ugGpSs",
+                    "youtube_26": "teL44ugGpSs",
                     "project": "DJ 06 Views 05 DTL"
                 },
                 {
                     "type": "video",
                     "title": "DJ 10.06 Template Inheritance in Django: Base and Extended Templates (6:05)",
-                    "kaltura_id": "1_svw6mc86",
+                    "kaltura_26": "1_svw6mc86",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_10_06",
+                    "target": "modal",
                     "media": "lesson-10-views/06-DJ-06-Views-06-Inherit.m4v",
-                    "youtube": "IMgml67lH9Y",
+                    "youtube_26": "IMgml67lH9Y",
                     "project": "DJ 06 Views 06 Inherit"
                 },
                 {
                     "type": "video",
                     "title": "DJ 10.07 Django URL Mapping and Reversing: Generating Links (12:52)",
-                    "kaltura_id": "1_vd9ipruz",
+                    "kaltura_26": "1_vd9ipruz",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_10_07",
+                    "target": "modal",
                     "media": "lesson-10-views/07-DJ-06-Views-07-Reverse.m4v",
-                    "youtube": "YT60BZJjySg",
+                    "youtube_26": "YT60BZJjySg",
                     "project": "DJ 06 Views 07 Reverse"
                 },
                 {
@@ -1275,48 +1325,60 @@
                     "type": "video",
                     "title": "DJ 13.01 HTML Forms and HTTP Methods in Django (8:19)",
                     "project": "DJ-10-Forms-01-getpost",
-                    "youtube": "KqH0Pu2ZnIg",
-                    "kaltura_id": "1_bpsld0t3",
+                    "youtube_26": "KqH0Pu2ZnIg",
+                    "kaltura_26": "1_bpsld0t3",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_13_01",
+                    "target": "modal",
                     "media": "lesson-13-html-forms/01-DJ-07-Forms-01-getpost.m4v"
                 },
                 {
                     "type": "video",
                     "title": "DJ 13.02 HTML Form Elements and Validation (11:49)",
                     "project": "DJ-10-Forms-02-HTML",
-                    "youtube": "iXgnkxwzZzM",
-                    "kaltura_id": "1_cgpvq5lo",
+                    "youtube_26": "iXgnkxwzZzM",
+                    "kaltura_26": "1_cgpvq5lo",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_13_02",
+                    "target": "modal",
                     "media": "lesson-13-html-forms/02-DJ-07-Forms-02-HTML.m4v"
                 },
                 {
                     "type": "video",
                     "title": "DJ 13.03 Cross-Site Request Forgery (CSRF) in Web Forms (5:52)",
                     "project": "DJ-10-Forms-03-CSRF",
-                    "youtube": "j-vdshWK9Lc",
-                    "kaltura_id": "1_f3tfgk1d",
+                    "youtube_26": "j-vdshWK9Lc",
+                    "kaltura_26": "1_f3tfgk1d",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_13_03",
+                    "target": "modal",
                     "media": "lesson-13-html-forms/03-DJ-07-Forms-03-CSRF.m4v"
                 },
                 {
                     "type": "video",
                     "title": "DJ 13.04 Django CSRF Token Implementation for Forms (9:16)",
                     "project": "DJ-10-Forms-04-Form-CSRF",
-                    "youtube": "w9Y6tIVGUTI",
-                    "kaltura_id": "1_eiiig020",
+                    "youtube_26": "w9Y6tIVGUTI",
+                    "kaltura_26": "1_eiiig020",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_13_04",
+                    "target": "modal",
                     "media": "lesson-13-html-forms/04-DJ-07-Forms-04-Form-CSRF.m4v"
                 },
                 {
                     "type": "video",
                     "title": "DJ 13.05 POST-REDIRECT-GET: Preventing Form Resubmission on Page Refresh (3:26)",
                     "project": "DJ-10-Forms-05-Refresh",
-                    "youtube": "Cug7pkRWQM0",
-                    "kaltura_id": "1_owdkdhs9",
+                    "youtube_26": "Cug7pkRWQM0",
+                    "kaltura_26": "1_owdkdhs9",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_13_05",
+                    "target": "modal",
                     "media": "lesson-13-html-forms/05-DJ-07-Forms-05-Refresh.m4v"
                 },
                 {
                     "type": "video",
                     "title": "DJ 13.06 POST Redirect Pattern for Form Submissions (8:04)",
                     "project": "DJ-10-Forms-06-Redirect",
-                    "youtube": "a_ahU4F1V2g",
-                    "kaltura_id": "1_qzikf4xh",
+                    "youtube_26": "a_ahU4F1V2g",
+                    "kaltura_26": "1_qzikf4xh",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_13_06",
+                    "target": "modal",
                     "media": "lesson-13-html-forms/06-DJ-07-Forms-06-Redirect.m4v"
                 },
                 {
@@ -1432,8 +1494,10 @@
                 {
                     "type": "video",
                     "title": "DJ 12.01 Django Generic Views: One Line Code for Reusable Model Views (16:28)",
-                    "youtube": "uPRabryhv5k",
-                    "kaltura_id": "1_jmjqo7ty",
+                    "youtube_26": "uPRabryhv5k",
+                    "kaltura_26": "1_jmjqo7ty",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_12_01",
+                    "target": "modal",
                     "project": "DJ 07 Views 08 Generic",
                     "media": "lesson-12-generic/01-DJ-06-Views-08-Generic.m4v"
                 },
@@ -1522,16 +1586,20 @@
                     "type": "video",
                     "title": "Review: DJ 10.01 Django Views and Templates: Application Output (6:59)",
                     "review": true,
-                    "youtube": "AQFC13D2mRM",
-                    "kaltura_id": "1_ls59lpcv",
+                    "youtube_26": "AQFC13D2mRM",
+                    "kaltura_26": "1_ls59lpcv",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_10_01",
+                    "target": "modal",
                     "media": "lesson-10-views/01-DJ-06-Views-01-Urls.m4v"
                 },
                 {
                     "type": "video",
                     "title": "Review: DJ 10.02 Django Template Views and Request Objects (6:19)",
                     "review": true,
-                    "youtube": "9Qk4vJMssMo",
-                    "kaltura_id": "1_ee6q7w4k",
+                    "youtube_26": "9Qk4vJMssMo",
+                    "kaltura_26": "1_ee6q7w4k",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_10_02",
+                    "target": "modal",
                     "project": "DJ 06 Views 02 Views",
                     "media": "lesson-10-views/02-DJ-06-Views-02-Views.m4v"
                 },
@@ -1539,8 +1607,10 @@
                     "type": "video",
                     "title": "Review: DJ 10.04 Django Templates: Rendering and Context (10:05)",
                     "review": true,
-                    "youtube": "mTvWrpMGWBA",
-                    "kaltura_id": "1_rr28mcvn",
+                    "youtube_26": "mTvWrpMGWBA",
+                    "kaltura_26": "1_rr28mcvn",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_10_04",
+                    "target": "modal",
                     "media": "lesson-10-views/04-DJ-06-Views-04-Templates.m4v"
                 },
                 {
@@ -1617,57 +1687,73 @@
                 {
                     "type": "video",
                     "title": "DJ 02.01 Web Request-Response Cycle (6:04)",
-                    "kaltura_id": "1_2y8uuxkt",
+                    "kaltura_26": "1_2y8uuxkt",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_02_01",
+                    "target": "modal",
                     "media": "lesson-02-http/01-Web-01-HTTP-01.m4v",
-                    "youtube": "ZT8uqIEG92o"
+                    "youtube_26": "ZT8uqIEG92o"
                 },
                 {
                     "type": "video",
                     "title": "DJ 02.02 Network Sockets as Computer Phone Calls (6:34)",
-                    "kaltura_id": "1_1p6b2a1z",
+                    "kaltura_26": "1_1p6b2a1z",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_02_02",
+                    "target": "modal",
                     "media": "lesson-02-http/02-Web-01-HTTP-02-Sockets.m4v",
-                    "youtube": "RDvlb_XgVyI"
+                    "youtube_26": "RDvlb_XgVyI"
                 },
                 {
                     "type": "video",
                     "title": "DJ 02.03 HTTP Protocol: History and URL Structure (16:28)",
-                    "kaltura_id": "1_7talvmaf",
+                    "kaltura_26": "1_7talvmaf",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_02_03",
+                    "target": "modal",
                     "media": "lesson-02-http/03-Web-01-HTTP-03-HTTP.m4v",
-                    "youtube": "Q5YIrYkrVXg"
+                    "youtube_26": "Q5YIrYkrVXg"
                 },
                 {
                     "type": "video",
                     "title": "DJ 02.04 Simple Python HTTP Client with Sockets (8:39)",
-                    "kaltura_id": "1_g183m3a4",
+                    "kaltura_26": "1_g183m3a4",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_02_04",
+                    "target": "modal",
                     "media": "lesson-02-http/04-Web-01-HTTP-04-Browser.m4v",
-                    "youtube": "Fxgw_BxZg2I"
+                    "youtube_26": "Fxgw_BxZg2I"
                 },
                 {
                     "type": "video",
                     "title": "DJ 02.05 Simple Python Web Server Using Sockets (16:07)",
-                    "kaltura_id": "1_81iajz8i",
+                    "kaltura_26": "1_81iajz8i",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_02_05",
+                    "target": "modal",
                     "media": "lesson-02-http/05-Web-01-HTTP-05-Server.m4v",
-                    "youtube": "PNt8zXl7EJ0"
+                    "youtube_26": "PNt8zXl7EJ0"
                 },
                 {
                     "type": "video",
                     "title": "DJ 02.06 Browser Debugger Console: Access in Firefox and Chrome (9:43)",
-                    "kaltura_id": "1_7hjlhqof",
+                    "kaltura_26": "1_7hjlhqof",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_02_06",
+                    "target": "modal",
                     "media": "lesson-02-http/06-dev-mode-walkthrough.mov",
-                    "youtube": "0JsWY3pmdak"
+                    "youtube_26": "0JsWY3pmdak"
                 },
                 {
                     "type": "video",
                     "title": "DJ 02.07 Django Application Structure and Request-Response Cycle (17:15)",
-                    "youtube": "zuCxAR3-CzA",
-                    "kaltura_id": "1_oji2q2zz",
+                    "youtube_26": "zuCxAR3-CzA",
+                    "kaltura_26": "1_oji2q2zz",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_02_07",
+                    "target": "modal",
                     "media": "lesson-02-http/07-DJ-11-BigPicture.m4v"
                 },
                 {
                     "type": "video",
                     "title": "DJ 02.09 Virtual Hosting: How a Single Server Hosts Multiple Domains (4:31)",
-                    "youtube": "KA5ZM3E9OjY",
-                    "kaltura_id": "1_ya6ljup1",
+                    "youtube_26": "KA5ZM3E9OjY",
+                    "kaltura_26": "1_ya6ljup1",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_02_09",
+                    "target": "modal",
                     "media": "lesson-02-http/09-DJ-01-Hosting-02-1080.mov"
                 },
                 {
@@ -1771,16 +1857,20 @@
                 {
                     "type": "video",
                     "title": "DJ 02.07 Django Application Structure and Request-Response Cycle (17:15)",
-                    "youtube": "zuCxAR3-CzA",
-                    "kaltura_id": "1_oji2q2zz",
+                    "youtube_26": "zuCxAR3-CzA",
+                    "kaltura_26": "1_oji2q2zz",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_02_07",
+                    "target": "modal",
                     "media": "lesson-02-http/07-DJ-11-BigPicture.m4v"
                 },
                 {
                     "type": "video",
                     "title": "DJ 02.08 Mini-Django: A Minimal Django Web Server for HTTP and Routing (36:59)",
-                    "kaltura_id": "1_qjwy5m0d",
+                    "kaltura_26": "1_qjwy5m0d",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_02_08",
+                    "target": "modal",
                     "media": "lesson-02-http/08-Web-04-Mini-Django.m4v",
-                    "youtube": "q6LGpiVPwaA"
+                    "youtube_26": "q6LGpiVPwaA"
                 },
                 {
                     "type": "header",
@@ -1857,16 +1947,20 @@
                     "type": "video",
                     "title": "DJ 14.01 Cookies and Sessions: Browser and Server Concepts (9:43)",
                     "project": "DJ-08-Cookies-01-Cookies",
-                    "youtube": "C75IW38hKI8",
-                    "kaltura_id": "1_iem44hof",
+                    "youtube_26": "C75IW38hKI8",
+                    "kaltura_26": "1_iem44hof",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_14_01",
+                    "target": "modal",
                     "media": "lesson-14-cookies/01-DJ-08-Cookies-01-Cookies.m4v"
                 },
                 {
                     "type": "video",
                     "title": "DJ 14.02 Django Sessions: Session Cookies and Storage (12:33)",
                     "project": "DJ-08-Cookies-02-Sessions",
-                    "youtube": "RjykNmVdcgI",
-                    "kaltura_id": "1_8n7xpvz5",
+                    "youtube_26": "RjykNmVdcgI",
+                    "kaltura_26": "1_8n7xpvz5",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_14_02",
+                    "target": "modal",
                     "media": "lesson-14-cookies/02-DJ-08-Cookies-02-Sessions.m4v"
                 },
                 {
@@ -1991,8 +2085,10 @@
                 {
                     "type": "video",
                     "title": "DJ 15.01 Django Data Modeling: Models, Normalization, and Integer Keys (5:52)",
-                    "youtube": "vgyYEE7XDzw",
-                    "kaltura_id": "1_zzm8kekx",
+                    "youtube_26": "vgyYEE7XDzw",
+                    "kaltura_26": "1_zzm8kekx",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_15_01",
+                    "target": "modal",
                     "project": "DJ 03 Many 01 Overview",
                     "media": "lesson-15-one-many/01-DJ-03-Many-01-Overview.m4v"
                 },
@@ -2384,56 +2480,70 @@
                 {
                     "type": "video",
                     "title": "Review: DJ 02.07 Django Application Structure and Request-Response Cycle (17:15)",
-                    "youtube": "zuCxAR3-CzA",
-                    "kaltura_id": "1_oji2q2zz",
+                    "youtube_26": "zuCxAR3-CzA",
+                    "kaltura_26": "1_oji2q2zz",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_02_07",
+                    "target": "modal",
                     "media": "lesson-02-http/07-DJ-11-BigPicture.m4v"
                 },
                 {
                     "type": "video",
                     "title": "Review: DJ 10.01 Django Views and Templates: Application Output (6:59)",
                     "review": true,
-                    "youtube": "AQFC13D2mRM",
-                    "kaltura_id": "1_ls59lpcv",
+                    "youtube_26": "AQFC13D2mRM",
+                    "kaltura_26": "1_ls59lpcv",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_10_01",
+                    "target": "modal",
                     "media": "lesson-10-views/01-DJ-06-Views-01-Urls.m4v"
                 },
                 {
                     "type": "video",
                     "title": "Review: DJ 10.02 Django Template Views and Request Objects (6:19)",
                     "review": true,
-                    "youtube": "9Qk4vJMssMo",
-                    "kaltura_id": "1_ee6q7w4k",
+                    "youtube_26": "9Qk4vJMssMo",
+                    "kaltura_26": "1_ee6q7w4k",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_10_02",
+                    "target": "modal",
                     "media": "lesson-10-views/02-DJ-06-Views-02-Views.m4v"
                 },
                 {
                     "type": "video",
                     "title": "Review: DJ 10.04 Django Templates: Rendering and Context (10:05)",
                     "review": true,
-                    "youtube": "mTvWrpMGWBA",
-                    "kaltura_id": "1_rr28mcvn",
+                    "youtube_26": "mTvWrpMGWBA",
+                    "kaltura_26": "1_rr28mcvn",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_10_04",
+                    "target": "modal",
                     "media": "lesson-10-views/04-DJ-06-Views-04-Templates.m4v"
                 },
                 {
                     "type": "video",
                     "title": "Review: DJ 10.06 Template Inheritance in Django: Base and Extended Templates (6:05)",
                     "review": true,
-                    "youtube": "IMgml67lH9Y",
-                    "kaltura_id": "1_svw6mc86",
+                    "youtube_26": "IMgml67lH9Y",
+                    "kaltura_26": "1_svw6mc86",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_10_06",
+                    "target": "modal",
                     "media": "lesson-10-views/06-DJ-06-Views-06-Inherit.m4v"
                 },
                 {
                     "type": "video",
                     "title": "Review: DJ 10.07 Django URL Mapping and Reversing: Generating Links (12:52)",
                     "review": true,
-                    "youtube": "YT60BZJjySg",
-                    "kaltura_id": "1_vd9ipruz",
+                    "youtube_26": "YT60BZJjySg",
+                    "kaltura_26": "1_vd9ipruz",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_10_07",
+                    "target": "modal",
                     "media": "lesson-10-views/07-DJ-06-Views-07-Reverse.m4v"
                 },
                 {
                     "type": "video",
                     "title": "Review: DJ 12.01 Django Generic Views: One Line Code for Reusable Model Views (16:28)",
                     "review": true,
-                    "youtube": "uPRabryhv5k",
-                    "kaltura_id": "1_jmjqo7ty",
+                    "youtube_26": "uPRabryhv5k",
+                    "kaltura_26": "1_jmjqo7ty",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_12_01",
+                    "target": "modal",
                     "media": "lesson-12-generic/01-DJ-06-Views-08-Generic.m4v"
                 },
                 {
@@ -2493,8 +2603,10 @@
                     "type": "video",
                     "title": "Review: DJ 10.02 Django Template Views and Request Objects (6:19)",
                     "review": true,
-                    "youtube": "9Qk4vJMssMo",
-                    "kaltura_id": "1_ee6q7w4k",
+                    "youtube_26": "9Qk4vJMssMo",
+                    "kaltura_26": "1_ee6q7w4k",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_10_02",
+                    "target": "modal",
                     "project": "DJ 06 Views 02 Views",
                     "media": "lesson-10-views/02-DJ-06-Views-02-Views.m4v"
                 },
@@ -2502,8 +2614,10 @@
                     "type": "video",
                     "title": "Review: DJ 10.04 Django Templates: Rendering and Context (10:05)",
                     "review": true,
-                    "youtube": "mTvWrpMGWBA",
-                    "kaltura_id": "1_rr28mcvn",
+                    "youtube_26": "mTvWrpMGWBA",
+                    "kaltura_26": "1_rr28mcvn",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_10_04",
+                    "target": "modal",
                     "project": "DJ 06 Views 04 Templates",
                     "media": "lesson-10-views/04-DJ-06-Views-04-Templates.m4v"
                 },
@@ -2512,8 +2626,10 @@
                     "title": "Review: DJ 13.06 POST Redirect Pattern for Form Submissions (8:04)",
                     "review": true,
                     "project": "DJ-10-Forms-06-Redirect",
-                    "youtube": "a_ahU4F1V2g",
-                    "kaltura_id": "1_qzikf4xh",
+                    "youtube_26": "a_ahU4F1V2g",
+                    "kaltura_26": "1_qzikf4xh",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_13_06",
+                    "target": "modal",
                     "media": "lesson-13-html-forms/06-DJ-07-Forms-06-Redirect.m4v"
                 },
                 {
@@ -2521,8 +2637,10 @@
                     "title": "Review: DJ 14.02 Django Sessions: Session Cookies and Storage (12:33)",
                     "review": true,
                     "project": "DJ-08-Cookies-02-Sessions",
-                    "youtube": "RjykNmVdcgI",
-                    "kaltura_id": "1_8n7xpvz5",
+                    "youtube_26": "RjykNmVdcgI",
+                    "kaltura_26": "1_8n7xpvz5",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_14_02",
+                    "target": "modal",
                     "media": "lesson-14-cookies/02-DJ-08-Cookies-02-Sessions.m4v"
                 },
                 {
@@ -2594,9 +2712,11 @@
                 {
                     "type": "video",
                     "title": "DJ 20.01 Django Marketplace Initial Project Setup with Virtual Environment (9:45)",
-                    "kaltura_id": "1_apzt9xxp",
+                    "kaltura_26": "1_apzt9xxp",
+                    "href": "https://video.tsugi.org/embed/DJ4E/DJ_20_01",
+                    "target": "modal",
                     "media": "lesson-20-mkt0-setup/01-mkt_00_setup_sqlite.m4v",
-                    "youtube": "9WZHLlOyoXY"
+                    "youtube_26": "9WZHLlOyoXY"
                 },
                 {
                     "type": "header",
