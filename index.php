@@ -26,7 +26,7 @@ code {
 
 <div id="container">
 <p style="border: 1px solid var(--primary, #0D47A1); border-left: 4px solid var(--primary, #0D47A1); margin: 0 0 1.2rem; padding: 0.75rem 1rem;">
-December 15: We moved to a new video server. If you experience problems, please mention it in the <a href="discussions">discussion tool</a>.
+December 15: We moved lecture videos to a new video server. If you experience problems, please mention it in the <a href="discussions">discussion tool</a>.
 </p>
 <div style="margin-left: 10px; float:right">
 <iframe width="400" height="225" src="https://www.youtube.com/embed/oxJQB4f2MMs?list=PLlRFEj9H3Oj5e-EH0t3kXrcdygrL9-u-Z&rel=0" frameborder="0" allowfullscreen title="Django for Everybody course introduction video"></iframe>
